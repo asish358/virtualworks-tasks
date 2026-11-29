@@ -22,7 +22,7 @@ def cvp_analysis(fixed_costs, price_per_unit, variable_cost_per_unit, target_pro
     }
 
 # --- Example Usage ---
-fixed_costs = 10000          # Total Fixed Costs
+fixed_costs = 10000          # Total Fixed Cos
 price = 50                   # Selling Price per Unit
 variable_cost = 30          
 desired_profit = 5000        # Target Profit
